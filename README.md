@@ -159,6 +159,9 @@ Ns-cemf/
     ├── index.html
     └── score.html
 ```
+---
+## 3.1 System Diagram
+<img width="3508" height="6896" alt="neurosense-cognitive-environment-mapping-framework-diagram" src="https://github.com/user-attachments/assets/a32f1243-311a-4eb9-aa0d-8597e36fc7f2" />
 
 ---
 ### Data Ingestion Interface for uploading
