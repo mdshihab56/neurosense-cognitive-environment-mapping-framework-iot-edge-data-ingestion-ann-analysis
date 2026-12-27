@@ -6,6 +6,18 @@
 
 This project is an integrated, edge-to-cloud **NeuroSense Cognitive Environment Mapping Framework** designed to track ambient atmospheric conditions and analyze their direct impact on human health and cognitive performance. The system features an array of precision hardware sensors managed by an ESP32 microcontroller, all housed within a modular, multi-tier custom enclosure constructed from transparent acrylic sheets, washers, and metallic hex standoffs. Telemetry data is smoothed locally using filtering algorithms, transmitted via a resilient Wi-Fi pipeline, and processed by a specialized Flask backend server running predictive Machine Learning models (ANN Classifier and Future Regression Forecasts) to generate real-time environmental quality indices and responsive boundary tracking dashboards.
 
+### Key Features and Technical Contributions
+1. Integrated IoT-Based Environmental Sensing
+2. Edge-Level Signal Conditioning
+3. Wi-Fi-Enabled Environmental Data Ingestion
+4. ANN-Based Environmental State Classification
+5. Multivariable Environmental Assessment
+6. Regression-Based Forecasting Architecture
+7. Automated Scientific Visualization
+8. Interactive Environmental Intelligence Dashboard
+9. Modular and Portable Hardware Architecture
+10. Human-Centered Environmental Intelligence 
+
 ---
 ## PCB & Prototype Versions
 ### 1. NeuroSense Edge One - Unified PCB Architecture
